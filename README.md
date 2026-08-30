@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Satya Dev Singh 👋
 
-<!--
-**amanx1208/amanx1208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI / ML Developer · Python · Backend · Applied AI
 
-Here are some ideas to get you started:
+I build practical AI systems with a focus on **reliability, security, and explainable decision-making**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Building
+
+- 🛡️ **DisputeShield** — bounded AI-assisted dispute-defense and evidence intelligence
+- 🤖 ML systems with deterministic decision boundaries
+- ⚙️ Python/FastAPI backend systems
+- 🔐 Security-conscious AI workflows
+
+### Featured Projects
+
+**🛡️ DisputeShield**
+
+AI-assisted dispute-defense system with runtime ML scoring, 22 evidence checks, a 13-gate deterministic policy chain, human approval, and hash-chained auditing.
+
+**🏭 Industrial Defect Detection**
+
+CNN-based industrial defect detection using TensorFlow and Streamlit.
+
+### Tech Stack
+
+**Languages**
+
+Python · JavaScript · SQL
+
+**AI / ML**
+
+Scikit-learn · TensorFlow · Pandas · NumPy
+
+**Backend**
+
+FastAPI · REST APIs · Pytest
+
+**Tools**
+
+Git · GitHub · Docker
+
+### Currently Learning
+
+AI engineering · ML systems · backend architecture · application security
+
+📫 Open to internships, collaborations, and interesting engineering projects.
