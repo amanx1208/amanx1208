@@ -1,48 +1,76 @@
 # Hi, I'm Satya Dev Singh 👋
 
-### AI / ML Developer · Python · Backend · Applied AI
+### AI/ML Developer · Python · Backend · Applied AI
 
-I build practical AI systems with a focus on **reliability, security, and explainable decision-making**.
+I build practical AI systems with a focus on **reliability, explainability, and secure decision-making**.
 
-### Currently Building
+---
 
-**🛡️ [DisputeShield](https://github.com/amanx1208/DisputeShield)**
+## 👨‍💻 About Me
 
-AI-assisted dispute-defense system with runtime ML scoring, 22 evidence checks, a 13-gate deterministic policy chain, human approval, and hash-chained auditing.
-- 🤖 ML systems with deterministic decision boundaries
-- ⚙️ Python/FastAPI backend systems
-- 🔐 Security-conscious AI workflows
+- 🤖 Interested in **AI/ML engineering and applied AI systems**
+- ⚙️ Building with **Python, FastAPI, and machine learning**
+- 🔐 Interested in reliable and security-conscious AI architecture
+- 🧠 Currently exploring ML systems, backend engineering, and application security
+- 🚀 Open to internships, collaborations, and interesting engineering opportunities
 
-### Featured Projects
+---
 
-**🛡️ DisputeShield**
+## 🚀 Featured Projects
 
-AI-assisted dispute-defense system with runtime ML scoring, 22 evidence checks, a 13-gate deterministic policy chain, human approval, and hash-chained auditing.
+### 🛡️ [DisputeShield](https://github.com/amanx1208/DisputeShield)
 
-**🏭 [Industrial Defect Detection](https://github.com/amanx1208/industrial-defect-detection-cnn)**
+AI-assisted, bounded dispute-defense and evidence intelligence system built for the **Razorpay AI Buildathon**.
 
-CNN-based industrial defect detection using TensorFlow and Streamlit.
+- Runtime ML scoring using a versioned **206-feature schema**
+- **22 evidence verification checks**
+- **13 deterministic policy gates** with veto authority over ML
+- Human approval bound to packet content hashes
+- Hash-chained audit trail and explicit data provenance
+- FastAPI backend with an interactive review interface
 
-### Tech Stack
+**Tech:** Python · FastAPI · Scikit-learn · Pandas · Pytest
 
-**Languages**
+---
 
+### 🏭 [Industrial Defect Detection CNN](https://github.com/amanx1208/industrial-defect-detection-cnn)
+
+Computer-vision system for detecting industrial defects using a **Convolutional Neural Network (CNN)** with TensorFlow and an interactive Streamlit interface.
+
+**Tech:** Python · TensorFlow · CNN · Computer Vision · Streamlit
+
+---
+
+## 🧰 Tech Stack
+
+**Languages**  
 Python · JavaScript · SQL
 
-**AI / ML**
+**AI / Machine Learning**  
+Scikit-learn · TensorFlow · Pandas · NumPy · Machine Learning · Deep Learning
 
-Scikit-learn · TensorFlow · Pandas · NumPy
-
-**Backend**
-
+**Backend**  
 FastAPI · REST APIs · Pytest
 
-**Tools**
-
+**Developer Tools**  
 Git · GitHub · Docker
 
-### Currently Learning
+---
 
-AI engineering · ML systems · backend architecture · application security
+## 🌱 Currently Learning
 
-📫 Open to internships, collaborations, and interesting engineering projects.
+- AI engineering and production ML systems
+- Backend architecture
+- Application security
+- Reliable and explainable AI systems
+
+---
+
+## 📫 Connect With Me
+
+- 💼 [LinkedIn](www.linkedin.com/in/satya-dev-singh-a04a17408)
+- 📧 Email: `satyadev20051@gmail.com`
+
+---
+
+*Building AI systems that don't just produce predictions — but make those predictions understandable, bounded, and useful.*
