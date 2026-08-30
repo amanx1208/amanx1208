@@ -68,7 +68,7 @@ Git · GitHub · Docker
 
 ## 📫 Connect With Me
 
-- 💼 [LinkedIn](www.linkedin.com/in/satya-dev-singh-a04a17408)
+- 💼 [LinkedIn](https://www.linkedin.com/in/satya-dev-singh-a04a17408/)
 - 📧 Email: `satyadev20051@gmail.com`
 
 ---
