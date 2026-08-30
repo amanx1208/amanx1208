@@ -6,7 +6,9 @@ I build practical AI systems with a focus on **reliability, security, and explai
 
 ### Currently Building
 
-- 🛡️ **DisputeShield** — bounded AI-assisted dispute-defense and evidence intelligence
+**🛡️ [DisputeShield](https://github.com/amanx1208/DisputeShield)**
+
+AI-assisted dispute-defense system with runtime ML scoring, 22 evidence checks, a 13-gate deterministic policy chain, human approval, and hash-chained auditing.
 - 🤖 ML systems with deterministic decision boundaries
 - ⚙️ Python/FastAPI backend systems
 - 🔐 Security-conscious AI workflows
