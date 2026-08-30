@@ -19,7 +19,7 @@ AI-assisted dispute-defense system with runtime ML scoring, 22 evidence checks, 
 
 AI-assisted dispute-defense system with runtime ML scoring, 22 evidence checks, a 13-gate deterministic policy chain, human approval, and hash-chained auditing.
 
-**🏭 Industrial Defect Detection**
+**🏭 [Industrial Defect Detection](https://github.com/amanx1208/industrial-defect-detection-cnn)**
 
 CNN-based industrial defect detection using TensorFlow and Streamlit.
 
